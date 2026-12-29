@@ -1,0 +1,18 @@
+{
+  "name": "agy-codex-pilot",
+  "displayName": "AGY Codex Pilot",
+  "version": "1.1.0",
+  "author": {
+    "name": "mdwsk88",
+    "url": "https://github.com/mdwsk88"
+  },
+  "homepage": "https://github.com/mdwsk88/agy-codex-pilot",
+  "repository": "https://github.com/mdwsk88/agy-codex-pilot",
+  "logo": "assets/logo.svg",
+  "description": "Clean, verifiable local Codex CLI (codex exec) execution for Google Antigravity — default --no-read-memories, zero-commit snapshots, binary net-delta patches, exact UUID resume, verified Git worktree isolation, and tiered independent review.",
+  "suggestedPrompts": [
+    "Delegate a scoped feature to Codex CLI and perform independent patch review",
+    "Run a clean read-only Codex audit to uncover hidden bugs and security risks",
+    "Ask Codex for an adversarial design review before implementing this plan"
+  ]
+}
