@@ -7,6 +7,8 @@
 
 English | [简体中文](./README_ZH.md)
 
+![AGY Codex Pilot — Clean, Verifiable Local Codex CLI Execution for Google Antigravity](./assets/cover.jpg)
+
 **Clean, verifiable local OpenAI Codex CLI (`codex exec`) execution for Google Antigravity.**
 
 AGY Codex Pilot pairs **Google Antigravity (Architect, Planner & Independent Reviewer)** with your local **OpenAI Codex CLI `0.180+` (Scoped Execution & Adversarial Review Worker)** through a zero-dependency Node.js ESM launcher and a structured 5-stage plugin workflow.
@@ -179,7 +181,8 @@ agy-codex-pilot/
 ├── README.md / README_ZH.md                        # English & Chinese documentation
 ├── CHANGELOG.md / CONTRIBUTING.md                  # Release notes & contributor guide
 ├── assets/
-│   └── logo.svg                                    # Plugin icon
+│   ├── logo.svg                                    # Plugin icon
+│   └── cover.jpg                                   # README hero & social preview banner
 ├── .github/workflows/
 │   └── test.yml                                    # CI matrix (Ubuntu & macOS, Node 20/22)
 ├── skills/

@@ -7,6 +7,8 @@
 
 [English](./README.md) | 简体中文
 
+![AGY Codex Pilot — 为 Google Antigravity 打造的纯净、可验收本地 Codex CLI 执行插件](./assets/cover.jpg)
+
 **为 Google Antigravity 打造的纯净、可验收的本地 OpenAI Codex CLI（`codex exec`）执行插件。**
 
 AGY Codex Pilot 让 **Google Antigravity（大脑：规划、写规格、分级独立验收）** 与本机 **OpenAI Codex CLI `0.180+`（双手：编码、排错、只读审计与对抗评审）** 清晰分工，全部采用零第三方依赖的 Node.js ESM 实现，并遵循标准 Antigravity 插件规范。
@@ -177,7 +179,8 @@ agy-codex-pilot/
 ├── README.md / README_ZH.md                        # 中英文说明文档
 ├── CHANGELOG.md / CONTRIBUTING.md                  # 更新日志与贡献指南
 ├── assets/
-│   └── logo.svg                                    # 插件图标
+│   ├── logo.svg                                    # 插件图标
+│   └── cover.jpg                                   # README 首页与社交分享封面图
 ├── .github/workflows/
 │   └── test.yml                                    # GitHub Actions CI (Ubuntu/macOS, Node 20/22)
 ├── skills/
